@@ -1,0 +1,24 @@
+.nav-logo
+EE
+
+.nav-name
+Home 
+About
+Skills
+projects
+contact
+
+
+===========Home=================
+.home-title
+Eslam Emad
+
+
+.home-job
+
+I am a Software Engineer
+
+
+.home-describtion
+
+
